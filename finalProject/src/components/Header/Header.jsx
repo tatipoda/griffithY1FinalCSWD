@@ -11,9 +11,12 @@ function Header({toggleTheme,theme}) {
     function toggleBurgerMenu(){
         setBurgerMenuOpen(!burgerMenuOpen);
     }
+    function closeBurgerMenu(){
+        setBurgerMenuOpen(false);
+    }
     useEffect(() => {
         const handleResize = () =>{
-            if(window.innerWidth > 1250){
+            if(window.innerWidth > 1550){
                 setBurgerMenuOpen(prev => {
                   if(prev == true) return false;
                   return prev;
@@ -25,7 +28,7 @@ function Header({toggleTheme,theme}) {
     }, []);
 
     const aboutUsItems = [
-        {id:0, name:'About Titan Lab', link:'/about'}, 
+        {id:0, name:'About Titan Lab', link:'/about'},
         {id:1, name:'FAQS', link:'/faqs'}
     ]
 
@@ -54,14 +57,30 @@ function Header({toggleTheme,theme}) {
       </nav>
 
       <nav className={`${styles.navMobile} ${burgerMenuOpen ? styles.open : ''}`}>
-        <Link to="/">Home</Link>
-        <DropDownMenu navItem = 'About us' dropDownMenuItems = {aboutUsItems}  isMobile = {true} />
-        <Link to="/classes">Classes</Link>
-        <Link to="/trainers">Trainers</Link>
-        <Link to="/membership">Membership</Link>
-        <Link to="/gallery">Gallery</Link>
-        <Link to="/contact">Contact</Link>
-        <Link to="/developers">Developers</Link>
+        <div className={styles.drawerTop}>
+            <Link to="/" className={styles.drawerBrand} onClick={closeBurgerMenu}>
+                <img src="/titanLogo.png" alt="Titan Lab" />
+                <span>Titan Lab</span>
+            </Link>
+            <button className={styles.drawerClose} onClick={closeBurgerMenu}>×</button>
+        </div>
+
+        <Link to="/membership" className={styles.drawerCta} onClick={closeBurgerMenu}>
+            Join Now
+        </Link>
+
+        <ul className={styles.drawerList}>
+            <li><Link to="/" onClick={closeBurgerMenu}>Home</Link></li>
+            <li>
+                <DropDownMenu navItem='About us' dropDownMenuItems={aboutUsItems} isMobile={true} onItemClick={closeBurgerMenu}/>
+            </li>
+            <li><Link to="/classes" onClick={closeBurgerMenu}>Classes</Link></li>
+            <li><Link to="/trainers" onClick={closeBurgerMenu}>Trainers</Link></li>
+            <li><Link to="/membership" onClick={closeBurgerMenu}>Membership</Link></li>
+            <li><Link to="/gallery" onClick={closeBurgerMenu}>Gallery</Link></li>
+            <li><Link to="/contact" onClick={closeBurgerMenu}>Contact</Link></li>
+            <li><Link to="/developers" onClick={closeBurgerMenu}>Developers</Link></li>
+        </ul>
       </nav>
 
 <div className={styles.headerActions}>
@@ -80,10 +99,10 @@ function Header({toggleTheme,theme}) {
       {theme === "dark" ?<BsSun size={22}/> : <FiMoon size={22}/>}
     <label className={styles.themeSwitch}>
         <input type="checkbox" className={styles.themeToggle} onChange={toggleTheme}></input>
-       
+
         <span className={styles.slider}></span>
     </label>
-    
+
     </div>
 
   <Link to="/membership" className={styles.joinButton}>
