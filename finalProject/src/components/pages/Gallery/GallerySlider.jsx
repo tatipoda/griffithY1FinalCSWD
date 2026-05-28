@@ -72,6 +72,13 @@ function GallerySlider() {
                   pagination: true,
                   arrows: true,
                   padding: '20%',
+                  breakpoints:{
+                    1000:{
+                      padding:'0%',
+                      gap:'0rem',
+                      arrows:false,
+                    }
+                  }
                  }}>
                 {sliderPhotos.map((photo) => (
                   <SplideSlide key={photo.id}>

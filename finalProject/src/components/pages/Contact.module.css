@@ -7,7 +7,9 @@
 }
 .content{
     display: flex;
-    width: 100%;
+    width: 95%;
+    margin:20px auto;
+    margin-bottom:50px;
     gap:20px;
     justify-content: center;
 }
@@ -22,7 +24,6 @@
     display:flex;
     flex-direction: column;
     width:100%;
-    margin:20px 0;
 }
 .formInner, .contactInner{
     margin:0 auto;
@@ -178,4 +179,12 @@ outline: none;
 .infoText p{
     margin:5px 0;
     color: var(--text-dim);
+}
+@media (max-width:1100px){
+    .content{
+        flex-direction: column;
+    }
+    .form, .contact{
+        max-width: 100%;
+    }
 }

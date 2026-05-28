@@ -2,7 +2,7 @@ import {useState} from 'react';
 import { PhoneInput } from 'react-international-phone';
 import 'react-international-phone/style.css';
 import emailjs from '@emailjs/browser';
-import {BiUser, BiEnvelope, BiPhone, BiMessageDetail} from 'react-icons/bi';
+import {BiUser, BiEnvelope, BiMessageDetail} from 'react-icons/bi';
 import { FaArrowRight } from 'react-icons/fa';
 import { FaMapMarkerAlt } from 'react-icons/fa';
 import { FaPhoneAlt } from 'react-icons/fa';

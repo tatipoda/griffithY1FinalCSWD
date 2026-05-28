@@ -2,6 +2,7 @@ import { Link } from "react-router-dom";
 import {useState, useEffect} from 'react';
 import DropDownMenu from "./DropDownMenu";
 import styles from "./Header.module.css";
+import { FaArrowRight } from 'react-icons/fa';
 
 function Header({toggleTheme,theme}) {
     const[burgerMenuOpen, setBurgerMenuOpen] = useState(false);
@@ -71,6 +72,7 @@ function Header({toggleTheme,theme}) {
 
   <Link to="/membership" className={styles.joinButton}>
     Join Now
+    <FaArrowRight className={styles.submitIcon} size={25}></FaArrowRight>
   </Link>
 
   <button className={`${styles.burgerButton} ${burgerMenuOpen ? styles.open : ''}`} onClick = {toggleBurgerMenu}>

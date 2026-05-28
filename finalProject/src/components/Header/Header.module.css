@@ -104,11 +104,19 @@
 }
 
 .joinButton {
-  padding: 12px 24px;
-  background-color: var(--text);
+  width: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap:22px;
+    font-weight: bold;
+    font-size: 18px;
+     padding: 15px 0;
+     border-radius: 10px;
+     cursor: pointer;
+  background-color: var(--yellow);
   color: var(--bg);
   text-decoration: none;
-  border-radius: 8px;
   font-weight: var(--fw-bold);
   transition: 0.2s;
   white-space: nowrap;
@@ -116,6 +124,7 @@
 
 .joinButton:hover {
   background-color: var(--red);
+  color: white;
   transform: translateY(-2px);
 }
 
@@ -317,7 +326,7 @@
     
     }
 }
-@media (max-width: 650px){
+@media (max-width: 700px){
     .header{
         flex-direction: column;
         height:150px;
