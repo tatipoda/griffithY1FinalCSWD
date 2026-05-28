@@ -3,6 +3,8 @@ import {useState, useEffect} from 'react';
 import DropDownMenu from "./DropDownMenu";
 import styles from "./Header.module.css";
 import { FaArrowRight } from 'react-icons/fa';
+import { FiMoon } from 'react-icons/fi';
+import { BsSun } from 'react-icons/bs';
 
 function Header({toggleTheme,theme}) {
     const[burgerMenuOpen, setBurgerMenuOpen] = useState(false);
@@ -31,12 +33,14 @@ function Header({toggleTheme,theme}) {
     <header className={styles.header}>
     <Link to="/" className={styles.logo}>
     <img src="/titanLogo.png" alt="Titan Lab Logo" />
-    </Link>
-    <div className ={styles.mobileLogo}>
-        <Link to="/">
-        <h2>Titan Lab</h2>
-        </Link>
+    <div className={styles.logoText}>
+    <div className={styles.logoName}>
+    <h2 className={styles.logoFirstWord}>Titan</h2>
+    <h2 className={styles.logoSecondWord}>Lab</h2>
     </div>
+    <p className={styles.logoMotivation}>Stronger every day</p>
+    </div>
+    </Link>
 
       <nav className={styles.navPc}>
         <Link to="/">Home</Link>
@@ -62,12 +66,24 @@ function Header({toggleTheme,theme}) {
 
 <div className={styles.headerActions}>
 
-    <div className={styles.themeSwitchContainer}>
+    <div className={styles.themeSwitchContainerPc}>
     <label className={styles.themeSwitch}>
         <input type="checkbox" className={styles.themeToggle} onChange={toggleTheme}></input>
         <span className={styles.slider}></span>
     </label>
-    <span className={styles.switchName}>{theme === "dark" ? "Light mode" : "Dark mode"}</span>
+    <span className={styles.switchName}>
+      {theme === "dark" ?<BsSun size={20}/> : <FiMoon size={20}/>}
+      {theme === "dark" ? "Light mode" : "Dark mode"}</span>
+    </div>
+
+      <div className={styles.themeSwitchContainerMobile}>
+      {theme === "dark" ?<BsSun size={22}/> : <FiMoon size={22}/>}
+    <label className={styles.themeSwitch}>
+        <input type="checkbox" className={styles.themeToggle} onChange={toggleTheme}></input>
+       
+        <span className={styles.slider}></span>
+    </label>
+    
     </div>
 
   <Link to="/membership" className={styles.joinButton}>

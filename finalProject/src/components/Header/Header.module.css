@@ -12,13 +12,47 @@
   z-index: 10;
 }
 
+.logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 100%;
+    gap:7px;
+}
+.logoText{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+   
+}
+.logoName{
+    display: flex;
+    gap:10px;
+}
+.logoSecondWord{
+    color:var(--yellow);
+}
+.logoMotivation{
+    font-size: 15px;
+      padding:0;
+    margin: 0;
+    margin-bottom:5px;
+}
+.logoName h2{
+    font-size: 32px;
+    padding:0;
+    margin: 0;
+}
 .logo img {
-  height: 100px;
+  height: 75px;
   padding:7px;
   object-fit: contain;
   filter: drop-shadow(0 0 6px rgba(0,0,0,0.25));
 }
-.mobileLogo{
+/* .mobileLogo{
     display: none;
     cursor: pointer;
 }
@@ -27,7 +61,7 @@
      text-align:center;
      margin:0;
 
-}
+} */
 
 .navPc {
   display: flex;
@@ -130,18 +164,28 @@
 
 
 /*Theme color regulation*/
-.themeSwitchContainer{
+.themeSwitchContainerPc{
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding-top:20px;
+    padding-top:18px;
+    width:130px;
     height:100%;
-    width:90px;
 }
+.themeSwitchContainerMobile{
+    display: none;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap:10px;
+    padding:0;   
+}
+
+
 .themeSwitch{
     position:relative;
     width:55px;
-    height:30px;
+    height:28px;
 }
 .themeSwitch input{
   display: none;
@@ -154,6 +198,9 @@
     cursor:pointer;
 }
 .switchName{
+    display: flex;
+    width:120px;
+    gap:10px;
     font-size: 15px;
     font-weight: var(--fw-semibold);
     margin-top:5px;
@@ -301,9 +348,12 @@
     
 
 
-@media (max-width: 1250px) {
+@media (max-width: 1550px) {
   .navPc {
    display: none;
+  }
+  .joinButton{
+    display: none;
   }
 
   .burgerButton{
@@ -318,39 +368,23 @@
 
 }
 @media (max-width: 900px){
-    .logo{
-        display: none;
-    }
-    .mobileLogo{
-        display: flex;
-    
-    }
+   
 }
 @media (max-width: 700px){
-    .header{
-        flex-direction: column;
-        height:150px;
-        padding:0;
-        gap:10px;
-        align-items: center;
-        justify-content: center;
-    }
+   
     .headerActions{
         display: flex;
-        justify-content:space-evenly;
-        width: 100%;
-     
+        gap:20px;
     }
-    .burgerButton{
-        margin-right:15px;
+    .themeSwitchContainerPc{
+        display: none;
     }
-    .mobileLogo{
-       justify-content: center;
-       width: 100%;
+    .themeSwitchContainerMobile{
+        display: flex;
+        flex-direction: row;
     }
-    .joinButton{
-        margin-right:25px;
-    }
+ 
+    
    
    
 }
