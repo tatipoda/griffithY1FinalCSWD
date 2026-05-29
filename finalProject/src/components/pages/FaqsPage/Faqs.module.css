@@ -1,9 +1,11 @@
+/* Dard mode */
 .previewFaqs{
     background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
    url("../../../assets/gallerry/headerFaqs.png");
 
 }
+/* Light mode */
 [data-theme="light"] .previewFaqs {
     background:
      linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
@@ -20,6 +22,7 @@ margin-bottom:20px;
     display: flex;
     flex-direction: column;
 }
+/* Row of category buttons */
 .buttonsContainer{
     width:100%;
     display: flex;
@@ -42,10 +45,12 @@ margin-bottom:20px;
     gap: 10px;
     white-space: nowrap;
 }
+/* Highlight selected category */
 .sectionButton.active{
     background-color: var(--yellow);
     color:black;
 }
+/* Arrow below the actuve button */
 .sectionButton.active::after{
     content:"";
     position:absolute;
@@ -56,6 +61,7 @@ margin-bottom:20px;
     border-right:15px solid transparent;
     border-top:15px solid var(--yellow);
 }
+/* Two column layout for questions */
 .questionsContainer{
     margin:40px 0;
 
@@ -70,6 +76,7 @@ margin-bottom:20px;
     width:50%;
 
 }
+/* individual question */
 .questionAnswerContainer{
     background-color: var(--bg-card);
     border-radius: 20px;
@@ -78,12 +85,14 @@ margin-bottom:20px;
     border: 1px solid var(--border-strong);
     transition: border-color 0.2s ease;
 }
+/* highlight card when hovered and open */
 .questionAnswerContainer:hover{
     border:1px solid var(--yellow);
 }
 .questionAnswerContainer.active{
     border:1px solid var(--yellow);
 }
+
 .question{
     background-color: var(--bg);
     color: var(--text);
@@ -100,6 +109,7 @@ margin-bottom:20px;
     background-color: var(--bg-card);
     
 }
+/* toggle close open icon */
 .closeOpenButton{
     position:relative;
     margin-left: 10px;
@@ -115,17 +125,20 @@ margin-bottom:20px;
     top:50%;
     transition: transform 0.3s ease-in-out;
 }
+/* horizontal line */
 .line1{
     transform: translateY(-50%);
 }
+/* vertical line */
 .line2{
     transform: translateY(-50%) rotate(90deg);
 }
+/* rotate line to turn it from plus to minus */
 .question.questionOpen .line2 {
     transform: translateY(-50%) rotate(0deg);
 }
 
-
+/* Answers hidden by default */
 .answer{
     max-height: 0;
     font-size:17px;
@@ -136,10 +149,12 @@ margin-bottom:20px;
     transition: max-height 0.3s ease-in-out;
     background-color: var(--bg-card);
 }
+/* show answer when open */
 .answer.open{
     max-height:300px;
  
 }
+/* Responsive design, vertical arrangement on mobile */
 @media(max-width:1100px){
     .sectionButton{
     padding:17px;

@@ -21,6 +21,7 @@ import trainers4 from '../../../assets/trainers/trainer1.jpg';
 import trainers5 from '../../../assets/trainers/trainer2.png';
 import trainers6 from '../../../assets/trainers/trainer3.png';
 
+// Gym and classes photos
 export const gymPhotos = [
     {
       id: 0,
@@ -90,6 +91,7 @@ export const gymPhotos = [
     alt: "Pilates class",
 wide:false}
       ];
+      // Trainers photos
     const trainersPhotos = [
 
     {
@@ -140,15 +142,18 @@ wide:false}
 export const GalleryContext = createContext();
 
 function GalleryProvider({children}){
+  // Track the currently selected category tab
     const [activeTab, setActiveTab] = useState("All");
     
+    // Filter gym photos by active tab, show all when ALL is selected
     const filteredPhotos =
         activeTab === "All"
         ? gymPhotos
         : gymPhotos.filter((photo) => photo.category === activeTab);
 
+        // Limit to 5 photos for the slider when a specific category is active
     const sliderPhotos =
-        activeTab === "All" ? filteredPhotos : filteredPhotos.slice(0, 6);
+        activeTab === "All" ? filteredPhotos : filteredPhotos.slice(0, 5);
 
         return(
             <GalleryContext.Provider value={{activeTab, setActiveTab, sliderPhotos, trainersPhotos}}>

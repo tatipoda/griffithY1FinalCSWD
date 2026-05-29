@@ -1,3 +1,4 @@
+// Home page
 import Card from './Card';
 import Coaches from "../TrainersPage/Coaches";
 import { Link } from "react-router-dom";
@@ -11,6 +12,7 @@ import { FaArrowRight } from 'react-icons/fa';
 import { Dumbbell, UserCheck, Users, Clock } from 'lucide-react';
 
 function HomePage() {
+  // Class cards data 
   const cards = [
     {id: 0, imageLink: yoga, cardName:"Strength Training", cardDetail:"Build muscle and power with progressive training"},
     {id: 1, imageLink: strength, cardName:"Power Lifting", cardDetail:"Focus on maximum strength and performance.r"},
@@ -21,10 +23,15 @@ function HomePage() {
     
   return (
     <main>
+      {/* Hero section */}
 <section className={styles.hero}>
   <div className={styles.heroContent}>
-    <h1>Titan Lab</h1>
-    <p>Train harder. Get stronger. Build discipline.</p>
+    <div className={styles.motivation}>
+    <h1>Built different. </h1>
+    <h1>Built at <span className={styles.highlight}>Titan Lab.</span></h1>
+    <p className={styles.par1}>Where strength meets discipline.</p>
+    <p className={styles.par2}>Train with purpose. Transform for life.</p>
+    </div>
     <div className={styles.buttonsContainer}>
        <Link to="/membership" className={styles.planButton}>
     <button type='submit' className={styles.getStartedButton}>
@@ -41,6 +48,7 @@ function HomePage() {
   </div>
 </section>
 
+{/* Benefits, 4 key points in two columns layout */}
    <section className={styles.benefitsContainer}>
     <div className = {styles.firstColumn}>
     <div className={styles.benefit}>
@@ -88,7 +96,7 @@ function HomePage() {
     </div>
 
    </section>
-
+{/* Classes section */}
     <section className={styles.section}>
         <h3 className={styles.groupName}>Our Classes</h3>
         <div className={styles.titleContainer}>
@@ -111,7 +119,7 @@ function HomePage() {
        </Link>
        </div>
       </section>
-
+{/* Coaches section */}
       <section className={styles.section}>
         <h3 className={styles.groupName}>Meet Our Coaches</h3>
         <div className={styles.titleContainerCoaches}>
@@ -119,7 +127,7 @@ function HomePage() {
         </div>
        <Coaches/>
       </section>
-
+{/* Action banner */}
       <section className={styles.cta}>
         <h2>Start your journey today!</h2>
          <Link to="/membership" className={styles.planButton}>

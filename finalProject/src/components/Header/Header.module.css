@@ -16,7 +16,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-
+   
     height: 100%;
     gap:7px;
 }
@@ -30,21 +30,29 @@
 }
 .logoName{
     display: flex;
-    gap:10px;
+    gap:17px;
+    
 }
+
 .logoSecondWord{
     color:var(--yellow);
 }
 .logoMotivation{
-    font-size: 15px;
+    font-size: 13px;
       padding:0;
     margin: 0;
     margin-bottom:5px;
+     font-family: 'Anton', 'sanf-serif';
+    text-transform: uppercase;
+  letter-spacing: 1px;
 }
 .logoName h2{
     font-size: 32px;
-    padding:0;
-    margin: 0;
+    padding:-0;
+    margin: -5px;
+    font-family: 'Anton', 'sanf-serif';
+    text-transform: uppercase;
+  letter-spacing: 1px;
 }
 .logo img {
   height: 75px;
@@ -122,6 +130,7 @@
     color: var(--yellow-deep);
 }
 
+
 .drawerCta{
     display: flex;
     align-items: center;
@@ -190,6 +199,10 @@
 }
 .navPc a, .navItem{
       height: 60px;
+      font-size:12px;
+      font-family: 'Montserrat', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
 }
 
 .navPc a::after, .navItem::after{

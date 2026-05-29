@@ -55,21 +55,27 @@
 }
 .gymName .logoName{
     display: flex;
-    gap:10px;
+    gap:17px;
 }
 .gymName .logoSecondWord{
     color:var(--yellow);
 }
 .gymName .logoMotivation{
-    font-size: 15px;
+    font-size: 13px;
       padding:0;
     margin: 0;
     margin-bottom:5px;
+       font-family: 'Anton', 'sanf-serif';
+    text-transform: uppercase;
+  letter-spacing: 1px;
 }
 .gymName .logoName h2{
     font-size: 32px;
     padding:0;
-    margin: 0;
+    margin: -5px;
+      font-family: 'Anton', 'sanf-serif';
+    text-transform: uppercase;
+  letter-spacing: 1px;
 }
 .gymName .logo img {
   height: 75px;

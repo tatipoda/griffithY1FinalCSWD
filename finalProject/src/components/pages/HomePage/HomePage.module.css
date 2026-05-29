@@ -14,21 +14,39 @@
   display: flex;
   justify-content: start;
   flex-direction: column;
-  max-width: 600px;
+  max-width: 900px;
+  /* border:1px solid white; */
 
   color: var(--bg);
   
 }
 
 .heroContent h1 {
-  font-size: 82px;
+  font-size: 92px;
   margin-bottom: 20px;
-}
+   font-family: 'Anton', 'sanf-serif';
+    text-transform: uppercase;
+  letter-spacing: 1px;
 
+  margin:0;
+}
+.highlight{
+  color:var(--yellow);
+}
 .heroContent p {
   font-size: 30px;
   margin-bottom: 30px;
+  
  
+}
+.motivation .par1{
+  font-size: 27px;
+   padding:0;
+   margin-bottom:20px;
+}
+.motivation .par2{
+  font-size: 22px;
+  padding:0;
 }
 
 .card button,

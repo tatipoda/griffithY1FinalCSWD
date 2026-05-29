@@ -3,14 +3,22 @@ import styles from './Membership.module.css';
 
 function Membership() {
   return (
-    <main className="page">
-      <h1>Membership</h1>
-      <div className={styles.membershipIntro}>
-         <p className={styles.membershipSlogan}> Choose the plan that matches your goals, lifestyle and training level.</p>
-  <p className={styles.membershipNote}>
-    All memberships are confirmed in person or by phone. One-day training passes are also available. Please contact our team for details.
-    </p>
-     </div>
+    <main>
+
+    <section className={`${styles.previewContact} preview`}>
+              <div className="container">
+                <div className="previewInner">
+                  <h1>Membership</h1>
+                  <p className="description">Choose the plan that matches your goals and lifestyle.</p>
+                  <div className="dividerLine">
+                    <span className="diamond"></span>
+                  </div>
+                  <p className="motivation"> All memberships are confirmed in person or by phone. One-day training passes are also available. Please contact our team for details.</p>
+                </div>
+              </div>
+            </section>
+
+  
       <section className={styles.pricingGrid}>
         <article className={styles.pricingCard}>
 

@@ -13,7 +13,9 @@ import Contact from "./components/pages/Contact";
 import Developers from "./components/pages/Developers";
 import Faqs from "./components/pages/FaqsPage/Faqs";
 
+
 import "./App.css";
+
 
 function App() {
   const [theme, setTheme] = useState("dark");

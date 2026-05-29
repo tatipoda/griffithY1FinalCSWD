@@ -2,8 +2,10 @@ import {useState} from 'react';
 import styles from './Faqs.module.css';
 
 function FaqsComponent({activeSection}){
+    // Track which question is currently open 
     const[faqOpen, setFaqOpen] = useState(0);
 
+    // All FAQS data
     const faqSections = [
     {
         id: 0,
@@ -147,10 +149,12 @@ function FaqsComponent({activeSection}){
 return(
      <div className={styles.questionsContainer}>
      <div className={styles.leftColumn}>
+        {/* Find the active section, take the first half of FAQS */}
         {faqSections
         .find(section => section.section === activeSection)
         .faqs.slice(0, Math.floor(faqSections.find(section => section.section === activeSection).faqs.length/2)).map((faq) => (
             <div className={`${styles.questionAnswerContainer} ${faqOpen === faq.id ? styles.active : ''}`} key={faq.key}>
+                {/* Toggle open and closed */}
                 <button 
                 className ={`${styles.question} ${faqOpen === faq.id ? styles.questionOpen : ''}`} 
                 onClick={() => setFaqOpen(faqOpen ===faq.id ? null: faq.id)}>
@@ -165,6 +169,7 @@ return(
         ))}
         </div>
         <div className={styles.rightColumn}>
+        {/* Same logic, second half of FAQS */}
         {faqSections
         .find(section => section.section === activeSection)
         .faqs.slice(Math.floor(faqSections.find(section => section.section === activeSection).faqs.length/2)).map((faq) => (

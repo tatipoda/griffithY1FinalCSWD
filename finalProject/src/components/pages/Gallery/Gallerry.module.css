@@ -1,10 +1,11 @@
+/* Dark mode preview*/
 .previewGallery{
     background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
     url("../../../assets/gallerry/headerGallery.png");
     background-position: center 10% !important;
 }
-
+/* Light mode preview */
 [data-theme="light"] .previewGallery{
     background:
      linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
@@ -16,8 +17,7 @@ section{
 margin-bottom:20px;
  
 }
-
-
+/* Rows of category filter tabs */
 .tabsContainer{
     max-width:700px;
     display: flex;
@@ -28,6 +28,7 @@ margin-bottom:20px;
     padding:0 30px;
     /* border:1px solid; */
 }
+/* Individual tab */
 .tab{
     max-width:200px;
     width:100%;
@@ -41,11 +42,12 @@ margin-bottom:20px;
     white-space: nowrap;
    text-align: center;
 }
+/* Highlight selected tab */
 .tab.active{
     background-color: var(--yellow);
     color:black;
 }
-
+/* Photo grid */
 .gridPhotos{
     width:90%;
     margin: 0 auto;
@@ -57,16 +59,19 @@ margin-bottom:20px;
     padding-left:12px;
     font-size: 25px;
 }
+/* Default grid */
 .grid{
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap:5px;
 }
+/* Trainers grid */
 .grid.trainers{
      display: grid;
     grid-template-columns: repeat(6, 1fr);
     gap:5px;
 }
+/* Base photo style */
 .gridPhoto{
     height:220px; 
     border:1px solid var(--border-strong);
@@ -77,19 +82,22 @@ margin-bottom:20px;
     transition: transform 0.3s ease, border-color 0.2s ease;
     cursor:pointer;
 }
-
+/* Scale up photo on hover */
 .gridPhoto:hover{
     transform: scale(1);
     border-color:var(--yellow)
 }
+/* Wide photos span 2 columns for variety */
 .gridPhotoWide{
     grid-column: span 2;
 }
+/* Trainer photo */
 .gridPhotoVertical{
     grid-column: span 1;
     height: 400px;
     
 }
+/* Responsive design, adjust slider and grid on smaller screens */
 @media(max-width:1200px){
         .grid.trainers{
     grid-template-columns: repeat(3, 1fr);

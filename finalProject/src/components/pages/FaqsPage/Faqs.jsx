@@ -1,3 +1,4 @@
+// Gallery page
 import { Link } from "react-router-dom";
 import {useState} from 'react';
 import FaqsComponent from "./FaqsComponent";
@@ -7,10 +8,12 @@ import { MdCardMembership } from "react-icons/md";
 import styles from './Faqs.module.css';
 
 function Faqs() {
+  // Track Faq selected section
 const[activeSection, setActiveSection] = useState('Classes & Training');
 
   return (
     <main>
+      {/* preview */}
          <section className={`${styles.previewFaqs} preview`}>
                 <div className="container">
                   <div className="previewInner">
@@ -24,11 +27,12 @@ const[activeSection, setActiveSection] = useState('Classes & Training');
                   </div>
                 </div>
               </section>
-
+        {/* FAQS buttons */}
         <section className={styles.faqs}>
             <div className="container">
                 <div className={styles.faqsInner}>
 
+            {/* Category buttons, click updates active section */}
             <div className={styles.buttonsContainer}>
                 <button className={`${styles.sectionButton} ${activeSection === 'Classes & Training' ? styles.active : ''}`} onClick={() => setActiveSection('Classes & Training')}> 
                 <FaDumbbell size={40}/>Classes & Training</button>

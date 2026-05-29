@@ -1,6 +1,20 @@
 
+.previewContact{
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
+    url("../../assets/gallerry/headerMembership.png");
+    background-position: center 50% !important;
+}
+[data-theme="light"] .previewContact {
+     background:
+    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+     url("../../assets/gallerry/headerMembershipWhite.png");
+    background-position: center 50% !important;
+} 
 .pricingGrid {
-  margin-top: 40px;
+  width:80%;
+  margin:40px auto;
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 25px;
@@ -83,6 +97,7 @@
   text-decoration: none;
   font-weight: 700;
   font-size: 20px;
+  border-radius: 10px;
 }
 
 .planButton:hover {

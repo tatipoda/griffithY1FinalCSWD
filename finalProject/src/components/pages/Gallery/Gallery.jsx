@@ -1,3 +1,4 @@
+// Gallery page
 import styles from "./Gallerry.module.css";
 import GallerySlider from "./GallerySlider";
 import GalleryGrid from "./GalleryGrid";
@@ -7,6 +8,7 @@ function Gallery() {
 
   return (
     <main>
+      {/* Preview*/}
       <section className={`${styles.previewGallery} preview`}>
         <div className="container">
           <div className="previewInner">
@@ -19,6 +21,7 @@ function Gallery() {
           </div>
         </div>
       </section>
+      {/* GalleryProvider, sharable between GallerySlider and GalleryGrid */}
       <GalleryProvider>
       <GallerySlider/>
       <GalleryGrid/>
