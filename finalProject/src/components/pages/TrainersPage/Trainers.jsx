@@ -9,12 +9,17 @@ function Trainers() {
         <div className="container">
           <div className="previewInner">
             <h1>Meet the Coaches</h1>
-            <p className="description">The people behind every set, every form check, every personal best</p>
+            <p className="description">
+              The people behind every set, every form check, every personal best
+            </p>
             <div className="dividerLine">
               <span className="diamond"></span>
             </div>
             <p className="motivation">
-              Every coach at Titan Lab is qualified, experienced, and genuinely invested in your progress. Whether you're chasing your first pull-up or your next competition, there's someone here who's been exactly where you are.
+              Every coach at Titan Lab is qualified, experienced, and genuinely
+              invested in your progress. Whether you're chasing your first
+              pull-up or your next competition, there's someone here who's been
+              exactly where you are.
             </p>
           </div>
         </div>
@@ -62,12 +67,12 @@ function Trainers() {
           </div>
         </div>
       </section>
-        <section className={styles.sectionSlider}>
-            <div className="container">
-              <h2 className={styles.title}>In Their Words</h2>
-              <Coaches />
-            </div>
-        </section>
+      <section className={styles.sectionSlider}>
+        <div className="container">
+          <h2 className={styles.title}>In Their Words</h2>
+          <Coaches />
+        </div>
+      </section>
 
       <section className={styles.howToTrain}>
         <div className="container">

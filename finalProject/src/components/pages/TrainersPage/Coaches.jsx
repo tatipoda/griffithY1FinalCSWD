@@ -12,6 +12,7 @@ import DevonCarterPhoto from "../../../assets/trainers/trainer2.png";
 import MeiTanakaPhoto from "../../../assets/trainers/trainer3.png";
 
 function Coaches() {
+// coaches array (for their stars rating react icons code is used, all other fields area just a text )
   const coaches = [
     {
       id: 1,
@@ -106,6 +107,7 @@ function Coaches() {
     },
   ];
 
+  // adjusting basic slider setting and mapping each trainer's card separately when needed
   return (
     <div className={styles.coachesInner}>
       <Splide
@@ -125,6 +127,7 @@ function Coaches() {
           },
         }}
       >
+
         {coaches.map((coach) => (
           <SplideSlide key={coach.id}>
             <div className={styles.coachesSlide}>
