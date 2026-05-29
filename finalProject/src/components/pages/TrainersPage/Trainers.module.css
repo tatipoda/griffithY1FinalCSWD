@@ -1,4 +1,7 @@
-/* ___________section + title___________ */
+section {
+  margin-bottom: 40px;
+}
+
 .sectionSlider {
   padding: 40px 0 60px;
 }
@@ -11,47 +14,39 @@
 
 }
 
-/*  _____________trainerTeam__________ */
-
-.trainersTeam {
-  background:
-    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.3)),
+.previewTrainers{
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
     url("../../../assets/trainers/trainersTeam.png");
-  background-size: cover;
-  background-repeat: no-repeat;
-  background-position: center 30%;
-  background-attachment: scroll;
-  background-color: rgb(0, 0, 0);
-
-  min-height: 50vh;
-  width: 100%;
+    background-position: center 30% ;
+    margin-bottom: 40px;
 }
 
-.trainersTeamInner {
-  width: 100%;
-  min-height: 50vh;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  transform: translateY(15%);
+.trainersTeamInner{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
 }
-
-.trainersTeamInfo {
-  text-align: center;
-  max-width: 600px;
+.trainersTeamInfo{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    max-width: 800px;
 }
-
-.trainersTeamTitle {
-  color: var(--always-white-text);
-  font-size: var(--fs-display);
+.trainersTeamTitle,
+.trainersTeamSubtitle,
+.trainersTeamText{
+    text-align: center;
 }
-.trainersTeamText {
-  color: var(--always-white-text);
-  font-size: var(--fs-body-m);
-}
-.trainersTeamSubtitle {
-  color: var(--text-yellow-deep);
-  font-size: var(--fs-body-l);
+[data-theme="light"] .previewTrainers {
+    background:
+    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+    url("../../../assets/trainers/trainersTeamWhite7.jpg");
+    background-position: center 30% ;
 }
 
 /* inners */

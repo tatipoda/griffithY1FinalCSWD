@@ -5,23 +5,17 @@ import Coaches from "./Coaches";
 function Trainers() {
   return (
     <main>
-      <section className={styles.trainersTeam}>
+      <section className={`${styles.previewTrainers} preview`}>
         <div className="container">
-          <div className={styles.trainersTeamInner}>
-            <div className={styles.trainersTeamInfo}>
-              <h1 className={styles.trainersTeamTitle}>Meet the Coaches</h1>
-              <h3 className={styles.trainersTeamSubtitle}>
-                The people behind every set, every form check, every personal
-                best.
-              </h3>
-              <p className={styles.trainersTeamText}>
-                Every coach at Titan Lab is qualified, experienced, and
-                genuinely invested in your progress. Whether you're chasing your
-                first pull-up or your next competition, there's someone here
-                who's been exactly where you are — and knows how to take you
-                further.
-              </p>
+          <div className="previewInner">
+            <h1>Meet the Coaches</h1>
+            <p className="description">The people behind every set, every form check, every personal best</p>
+            <div className="dividerLine">
+              <span className="diamond"></span>
             </div>
+            <p className="motivation">
+              Every coach at Titan Lab is qualified, experienced, and genuinely invested in your progress. Whether you're chasing your first pull-up or your next competition, there's someone here who's been exactly where you are.
+            </p>
           </div>
         </div>
       </section>

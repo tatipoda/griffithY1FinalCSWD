@@ -11,19 +11,16 @@ import GallerySlider from "./Gallery/GallerySlider";
 function About() {
   return (
     <main>
-      <section className={styles.preview}>
+      <section className={`${styles.previewAbout} preview`}>
         <div className="container">
-          <div className={styles.previewInner}>
-            <h1 className={styles.previewTitle}>About Titan Lab</h1>
-            <h3 className={styles.previewSubtitle}>
-              Strength, confidence, and progress that lasts.
-            </h3>
-            <p className={styles.previewParagraph}>
-              Titan Lab is a modern Dublin gym built around one simple idea —
-              training should make you stronger, not just tired. We combine
-              professional coaching, a welcoming community and a clean,
-              well-equipped facility so every member, from total beginner to
-              competitive athlete, has a place to grow.
+          <div className="previewInner">
+            <h1>About Titan Lab</h1>
+            <p className="description">Strength, confidence, and progress that lasts</p>
+            <div className="dividerLine">
+              <span className="diamond"></span>
+            </div>
+            <p className="motivation">
+              Titan Lab is a modern Dublin gym built around one simple idea — training should make you stronger, not just tired. We combine professional coaching, a welcoming community and a clean, well-equipped facility so every member has a place to grow.
             </p>
           </div>
         </div>

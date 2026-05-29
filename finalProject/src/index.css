@@ -299,8 +299,7 @@ td {
   color: var(--yellow);
   max-width: 700px;
   margin:0;
-  
-
+  text-align: center;
 }
 .dividerLine{
     display: flex;
