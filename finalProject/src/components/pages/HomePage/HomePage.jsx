@@ -38,6 +38,7 @@ function HomePage() {
 </section>
 
    <section className={styles.benefitsContainer}>
+    <div className = {styles.firstColumn}>
     <div className={styles.benefit}>
       <Dumbbell className={styles.benefitIcon} size={45}></Dumbbell>
 
@@ -55,8 +56,10 @@ function HomePage() {
          <p className={styles.description}>Certified coaches to guide you</p>
         
       </div>
+      </div>
       
     </div>
+    <div className={styles.secondColumn}>
 
     <div className={styles.benefit}>
       <Users className={styles.benefitIcon} size={45}></Users>
@@ -75,6 +78,7 @@ function HomePage() {
          <h2 className={styles.title}>Open 24/7</h2>
          <p className={styles.description}>Fitness on your schedule</p>
         
+      </div>
       </div>
       
     </div>

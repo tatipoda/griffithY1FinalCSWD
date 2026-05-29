@@ -4,6 +4,13 @@
     url("../../../assets/gallerry/headerGallery.png");
     background-position: center 10% !important;
 }
+
+[data-theme="light"] .previewGallery{
+    background:
+    linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.5)),
+    url("../../../assets/gallerry/headerGalleryWhite.png");
+    background-position: center 14% !important;
+}
 section{
 margin-bottom:20px;
  
@@ -28,15 +35,16 @@ margin-bottom:20px;
     border-radius: 20px;
     position: relative;
     background-color: var(--text-dim);
-    color:var(--text);
+    color:white;
     border:none;
     white-space: nowrap;
    text-align: center;
 }
 .tab.active{
     background-color: var(--yellow);
-    color:var(--bg)
+    color:black;
 }
+
 .gridPhotos{
     width:90%;
     margin: 0 auto;
@@ -52,7 +60,11 @@ margin-bottom:20px;
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap:5px;
-
+}
+.grid.trainers{
+     display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap:5px;
 }
 .gridPhoto{
     height:220px; 
@@ -74,17 +86,34 @@ margin-bottom:20px;
 }
 .gridPhotoVertical{
     grid-column: span 1;
-    height: 500px;
+    height: 400px;
     
+}
+@media(max-width:1200px){
+        .grid.trainers{
+    grid-template-columns: repeat(3, 1fr);
+
+}
 }
 @media(max-width:1000px){
    .grid{
     grid-template-columns: repeat(2,1fr);
    }
+    .galleryContainer {
+        width: 100%;
+    }
+    .galleryContainer .splide {
+        padding: 0 30px;
+        padding-bottom: 45px;
+    }
+
    
 }
 @media(max-width:700px){
     .gridPhoto{
         height: 150px;
+    }
+    .grid.trainers .gridPhoto{
+        height:300px;
     }
 }

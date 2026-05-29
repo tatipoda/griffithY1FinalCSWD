@@ -57,62 +57,38 @@ export const gymPhotos = [
       alt: "Resistance machines section",
       wide:true
     },
+
     { id: 5, 
-    src: floor5, 
-    category: "Gym floor", 
-    alt: "Dumbbells rack", 
-    wide:false},
-
-    { id: 6, 
-    src: floor5, 
-    category: "Gym floor", 
-    alt: "Dumbbells rack", 
-    wide:false},
-
-    { id: 7, 
     src: classes1,
     category: "Classes", 
     alt: "HIIT class in session",
     wide:false },
 
     {
-      id: 8,
+      id: 6,
       src: classes2,
       category: "Classes",
       alt: "Yoga class morning session",
       wide:false
     },
-    { id: 9, 
+    { id: 7, 
     src: classes3, 
     category: "Classes", 
     alt: "Spinning class",
     wide:false  },
     
     {
-      id: 10,
+      id: 8,
       src: classes4,
       category: "Classes",
       alt: "Boxing class with pads",
       wide:false
     },
-    { id: 11, 
+    { id: 9, 
     src: classes5, 
     category: "Classes", 
     alt: "Pilates class",
-wide:false},
-    {
-      id: 12,
-      src: classes5,
-      category: "Classes",
-      alt: "Group fitness session",
-      wide:false
-    },
-    {id: 13,
-      src: classes5,
-      category: "Classes",
-      alt: "Group fitness session",
-      wide:true
-    }
+wide:false}
       ];
     const trainersPhotos = [
 
@@ -125,21 +101,21 @@ wide:false},
     },
     {
       id: 1,
-      src: trainers2,
+      src: trainers3,
       category: "Trainers",
       alt: "Trainer demonstrating proper form",
       wide:false
     },
     {
       id: 2,
-      src: trainers3,
+      src: trainers4,
       category: "Trainers",
       alt: "One on one training session",
       wide:false
     },
     {
       id: 3,
-      src: trainers4,
+      src: trainers2,
       category: "Trainers",
       alt: "Trainer assisting with stretching",
       wide:false
@@ -156,13 +132,8 @@ wide:false},
       category: "Trainers",
       alt: "Trainer running a group warmup",
       wide:false
-    },
-      {id: 6,
-      src: trainers6,
-      category: "Trainers",
-      alt: "Trainer running a group warmup",
-      wide:false
     }
+    
      ];
 
 

@@ -10,7 +10,7 @@ function GalleryGrid(){
         <section className={styles.gridPhotos}>
         <div className={styles.gridPhotosInner}>
           <h3 className={styles.gridTitle}> Browse All Photos </h3>
-          <div className={styles.grid}>
+          <div className={`${activeTab ==="Trainers" ? `${styles.trainers} ${styles.grid}` : `${styles.grid}`}`}>
             {activeTab === "Trainers" ? (
             trainersPhotos.map(photo => 
             <img key = {photo.id} src={photo.src} alt={photo.alt} 

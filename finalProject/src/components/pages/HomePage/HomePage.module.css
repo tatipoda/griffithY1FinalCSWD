@@ -40,7 +40,6 @@
 }
 .buttonsContainer{
   display: flex;
-  border: 1px solid;
   gap:30px;
 }
 .getStartedButton, .exploreButton{
@@ -70,12 +69,19 @@
   padding:30px 20px;
   margin:0 auto;
 }
+.firstColumn, .secondColumn{
+  display: flex;
+  justify-content: space-around;
 
+  width:100%;
+
+}
 .benefit{
   display: flex;
   gap:15px;
    align-items: center;
    padding-right:20px;
+
 }
 .text{
   display: flex;
@@ -92,6 +98,7 @@
   color:var(--text-muted)
 }
 .benefitIcon{
+  flex-shrink: 0;
   color:var(--yellow);
 }
 
@@ -233,6 +240,8 @@
   font-size: 32px;
 }
 
+
+
 @media (max-width: 900px) {
   .hero {
     min-height: 520px;
@@ -244,6 +253,26 @@
 
   .trainers {
     grid-template-columns: 1fr;
+  }
+  .benefitsContainer{
+    flex-direction: column;
+      padding:20px 20px;
+    gap:20px;
+  }
+  .benefit{
+      width:300px;
+  }
+
+ 
+
+}
+@media(max-width:550px){
+
+  .firstColumn, .secondColumn{
+    flex-direction: column;
+    align-items: start;
+    gap:20px;
+    justify-content: center;
   }
 }
 .card img {

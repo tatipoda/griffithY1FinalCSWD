@@ -39,7 +39,7 @@ function GallerySlider() {
             </div>
 
             <div className="galleryContainer">
-              <div className={styles.sliderInner}>
+              <div className={`${activeTab === "Trainers" ? 'sliderTrainers': ''}`}>
                 {activeTab === "Trainers" ? (
                   <Splide
                   options={{
@@ -50,6 +50,14 @@ function GallerySlider() {
                 gap: '1.5rem',
                 pagination: true,
                 arrows: true, 
+                 breakpoints:{
+                    1000:{
+                       padding:'0%',
+                      gap:'0rem',
+                      arrows:false,
+                      perPage: 2
+                    }
+                  }
                  }}>
                    {trainersPhotos.map((photo) => (
                   <SplideSlide key={photo.id}>
