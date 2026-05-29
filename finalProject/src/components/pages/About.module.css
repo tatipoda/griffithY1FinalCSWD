@@ -7,6 +7,8 @@ section {
     url("../../assets/about/weightlifting.jpg");
     background-position: center 50% ;
     margin-bottom: 40px;
+      background-repeat: no-repeat;
+  background-size: cover;
 }
 [data-theme="light"] .previewAbout {
     background:
@@ -14,6 +16,12 @@ section {
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
     url("../../assets/about/weightliftingWhite.jpg");
     background-position: center 50% ;
+      background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.previewTitle{
+text-align: center;
 }
 
 /* __________ourHistory_________ */

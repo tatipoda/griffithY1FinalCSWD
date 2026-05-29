@@ -3,6 +3,7 @@ import Ivan from "../../assets/gallerry/Ivan.jpg";
 import Arkadii from "../../assets/gallerry/Arkadii.jpg";
 import Vlad from "../../assets/gallerry/Vlad.jpg";
 
+// data for all developers so cards can be generated automatically
 const developers = [
   {
     name: "Arkadii Redozubov",
@@ -48,48 +49,64 @@ const developers = [
 
 function Developers() {
   return (
-  <main>
-  <section className={`${styles.previewDevelopers} preview`}>
-    <div className="container">
-      <div className="previewInner">
-        <h1>Project Developers</h1>
-        <p className="description">
-          Meet the team behind Titan Lab
-        </p>
+    <main>
 
-        <div className="dividerLine">
-          <span className="diamond"></span>
+      {/* top banner same style as other pages */}
+      <section className={`${styles.previewDevelopers} preview`}>
+        <div className="container">
+          <div className="previewInner">
+
+            <h1>Project Developers</h1>
+
+            <p className="description">
+              Meet the team behind Titan Lab
+            </p>
+
+            {/* small decorative divider */}
+            <div className="dividerLine">
+              <span className="diamond"></span>
+            </div>
+
+          </div>
         </div>
+      </section>
 
-      </div>
-    </div>
-  </section>
+      {/* developer cards section */}
+      <section className={styles.team}>
 
-<section className={styles.team}>
-  {developers.map((dev) => (
-  <article key={dev.name} className={styles.developer}>
-   <div className={styles.avatar}>
-   <img src={dev.image} alt={dev.name} />
-   </div>
+        {/* generating cards from developers array */}
+        {developers.map((dev) => (
+          <article key={dev.name} className={styles.developer}>
 
-      <div className={styles.info}>
-        <h2>{dev.name}</h2>
+            {/* developer photo */}
+            <div className={styles.avatar}>
+              <img src={dev.image} alt={dev.name} />
+            </div>
 
-        <span className={styles.role}>
-          {dev.role}
-        </span>
+            {/* name, role and contribution list */}
+            <div className={styles.info}>
 
-        <ul>
-          {dev.contributions.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-      </div>
-    </article>
-  ))}
-</section>
+              <h2>{dev.name}</h2>
 
-</main>
+              <span className={styles.role}>
+                {dev.role}
+              </span>
+
+              {/* list of pages and features this person worked on */}
+              <ul>
+                {dev.contributions.map((item) => (
+                  <li key={item}>{item}</li>
+                ))}
+              </ul>
+
+            </div>
+
+          </article>
+        ))}
+
+      </section>
+
+    </main>
   );
 }
 

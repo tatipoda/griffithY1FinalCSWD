@@ -14,7 +14,7 @@ function About() {
       <section className={`${styles.previewAbout} preview`}>
         <div className="container">
           <div className="previewInner">
-            <h1>About Titan Lab</h1>
+            <h1 className={styles.previewTitle}>About Titan Lab</h1>
             <p className="description">Strength, confidence, and progress that lasts</p>
             <div className="dividerLine">
               <span className="diamond"></span>

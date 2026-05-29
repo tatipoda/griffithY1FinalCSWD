@@ -1,27 +1,19 @@
+/* banner background for dark theme */
 .previewClasses {
   background:
     linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.6)),
     url("../../assets/gallerry/headerClasses.png") center 45% / cover no-repeat !important;
 }
 
-
-[data-theme="light"] .previewClasses {
-     background:
-    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
-    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-     url("../../assets/gallerry/headerClassesWhite.png");
-    background-position: center 50% !important;
-}
-
+/* banner background for light theme */
 [data-theme="light"] .previewClasses {
   background:
     linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
-  url("../../assets/gallerry/headerClassesWhite.png") center 45% / cover no-repeat !important;
+    url("../../assets/gallerry/headerClassesWhite.png") center 45% / cover no-repeat !important;
 }
 
-
-
+/* bottom call to action block             (cta - call to action)*/
 .classesCta {
   margin-top: 70px;
   padding: 45px;
@@ -31,16 +23,19 @@
   border-radius: 14px;
 }
 
+/* cta heading */
 .classesCta h2 {
   font-size: 34px;
   margin-bottom: 16px;
 }
 
+/* cta text */
 .classesCta p {
   margin: 0 auto 24px;
   color: var(--text-muted);
 }
 
+/* cta link styled as button */
 .classesCta a {
   display: inline-block;
   padding: 14px 26px;
@@ -49,5 +44,3 @@
   font-weight: 700;
   text-decoration: none;
 }
-
-

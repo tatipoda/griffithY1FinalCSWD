@@ -5,35 +5,42 @@ import ClassesFaq from "../classes/ClassesFaq";
 
 function Classes() {
   return (
-  <main>
-<section className={`${styles.previewClasses} preview`}>
-    <div className="container">
-      <div className="previewInner">
-        <h1>Classes</h1>
+    <main>
 
-        <p className="description">
-          Group Training Schedule
-        </p>
+      {/* top banner for classes page */}
+      <section className={`${styles.previewClasses} preview`}>
+        <div className="container">
+          <div className="previewInner">
 
-        <div className="dividerLine">
-          <span className="diamond"></span>
+            <h1>Classes</h1>
+
+            <p className="description">
+              Group Training Schedule
+            </p>
+
+            {/* small divider under heading */}
+            <div className="dividerLine">
+              <span className="diamond"></span>
+            </div>
+
+            <p className="motivation">
+              Coached, structured and designed to help every member train with confidence.
+            </p>
+
+          </div>
         </div>
+      </section>
 
-        <p className="motivation">
-          Coached, structured and designed to help every member train with confidence.
-        </p>
-      </div>
-    </div>
-  </section>
-
-
-
+      {/* schedule with morning / midday / evening tabs */}
       <WeeklySchedule />
 
+      {/* cards with all class types */}
       <ClassCatalogue />
 
+      {/* questions that open on click */}
       <ClassesFaq />
 
+      {/* bottom call to action */}
       <section className={styles.classesCta}>
         <h2>Not sure which class fits you?</h2>
 
@@ -44,6 +51,7 @@ function Classes() {
 
         <a href="/contact">Contact Us</a>
       </section>
+
     </main>
   );
 }
