@@ -5,36 +5,28 @@ import ClassesFaq from "../classes/ClassesFaq";
 
 function Classes() {
   return (
-    <main className="page">
-      <section className={styles.hero}>
-        <div>
-          <p className={styles.label}>Classes</p>
+  <main>
+<section className={`${styles.previewClasses} preview`}>
+    <div className="container">
+      <div className="previewInner">
+        <h1>Classes</h1>
 
-          <h1>Group Training Schedule</h1>
+        <p className="description">
+          Group Training Schedule
+        </p>
 
-          <p>
-            Coached, structured and designed to help every member train with
-            confidence.
-          </p>
+        <div className="dividerLine">
+          <span className="diamond"></span>
         </div>
 
-        <div className={styles.stats}>
-          <div>
-            <strong>10</strong>
-            <span>class types</span>
-          </div>
+        <p className="motivation">
+          Coached, structured and designed to help every member train with confidence.
+        </p>
+      </div>
+    </div>
+  </section>
 
-          <div>
-            <strong>7</strong>
-            <span>coaches</span>
-          </div>
 
-          <div>
-            <strong>60+</strong>
-            <span>members per week</span>
-          </div>
-        </div>
-      </section>
 
       <WeeklySchedule />
 

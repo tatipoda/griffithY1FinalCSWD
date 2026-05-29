@@ -1,8 +1,12 @@
 import styles from "./Developers.module.css";
+import Ivan from "../../assets/gallerry/Ivan.jpg";
+import Arkadii from "../../assets/gallerry/Arkadii.jpg";
+import Vlad from "../../assets/gallerry/Vlad.jpg";
 
 const developers = [
   {
     name: "Arkadii Redozubov",
+    image: Arkadii,
     role: "Frontend Developer",
     contributions: [
       "Contact page",
@@ -15,6 +19,7 @@ const developers = [
 
   {
     name: "Ivan Pereverziev",
+    image: Ivan,
     role: "Frontend Developer",
     contributions: [
       "Initial site structure",
@@ -29,6 +34,7 @@ const developers = [
 
   {
     name: "Vladyslav Zinets",
+    image: Vlad,
     role: "Frontend Developer",
     contributions: [
       "About Us page",
@@ -61,10 +67,10 @@ function Developers() {
 
 <section className={styles.team}>
   {developers.map((dev) => (
-    <article key={dev.name} className={styles.developer}>
-      <div className={styles.avatar}>
-        Photo
-      </div>
+  <article key={dev.name} className={styles.developer}>
+   <div className={styles.avatar}>
+   <img src={dev.image} alt={dev.name} />
+   </div>
 
       <div className={styles.info}>
         <h2>{dev.name}</h2>
