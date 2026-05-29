@@ -2,7 +2,19 @@
 .hero {
   min-height: 650px;
   background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-    url("/gym-hero.jpg");
+    url("../../../assets/home/homeBlack.png");
+   /* background-color: var(--bg); */
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding: 0 6%;
+}
+
+[data-theme="light"] .hero {
+  min-height: 650px;
+  background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+    url("../../../assets/home/homeWhite.png");
    /* background-color: var(--bg); */
   background-size: cover;
   background-position: center;
