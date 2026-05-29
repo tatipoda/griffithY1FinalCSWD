@@ -36,23 +36,34 @@ function Footer({theme}) {
       <div>
         <h3>Quick Links</h3>
         <Link to="/">Home</Link>
-        <Link to="/about">About Us</Link>
         <Link to="/classes">Classes</Link>
+         <Link to="/gallery">Gallery</Link>
         <Link to="/trainers">Trainers</Link>
+           <Link to="/about">About Us</Link>
       </div>
 
       <div>
-        <h3>Membership</h3>
-        <Link to="/membership">Pricing</Link>
-        <Link to="/membership">Plans</Link>
+        <h3>Support</h3>
+        <Link to="/membership">Membership</Link>
         <Link to="/contact">Contact</Link>
          <Link to="/faqs">FAQS</Link>
+        <Link to="/developers">Developers</Link>
       </div>
 
       <div>
-        <h3>Project</h3>
-        <Link to="/gallery">Gallery</Link>
-        <Link to="/developers">Developers</Link>
+        <h3>Contact</h3>
+        <div className={styles.location}>
+        <p>Titan Lab Gym Unit 7B</p>
+        <p>Northwest Business Park</p>
+        <p>Ballycoolin, Dublin 15, Ireland</p>
+        </div>
+        <div className={styles.email}>
+          <p>titanlab675@gmail.com</p>
+        </div>
+        <div className={styles.phone}>
+          <p>+353 (85) 807 6628</p>
+        </div>
+        
       </div>
       </div>
       </div>

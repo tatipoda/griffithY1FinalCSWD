@@ -26,13 +26,17 @@ function HomePage() {
     <h1>Titan Lab</h1>
     <p>Train harder. Get stronger. Build discipline.</p>
     <div className={styles.buttonsContainer}>
+       <Link to="/membership" className={styles.planButton}>
     <button type='submit' className={styles.getStartedButton}>
       Get started
       <FaArrowRight className={styles.submitIcon} size={25}></FaArrowRight>
     </button>
+    </Link>
+    <Link to="/classes" className={styles.planButton}>
      <button type='submit' className={styles.exploreButton}>
       Explore classes
     </button>
+    </Link>
     </div>
   </div>
 </section>
@@ -89,10 +93,12 @@ function HomePage() {
         <h3 className={styles.groupName}>Our Classes</h3>
         <div className={styles.titleContainer}>
         <h2 className={styles.title}>Find your strength</h2>
+        <Link to="/classes" className={styles.planButton}>
         <button type='submit' className={styles.allClassesButton}>
         View all classes
         <FaArrowRight className={styles.allClassesIcon} size={25}></FaArrowRight>
         </button>
+        </Link>
         </div>
 
       <div className={styles.cards}>
@@ -116,7 +122,9 @@ function HomePage() {
 
       <section className={styles.cta}>
         <h2>Start your journey today!</h2>
+         <Link to="/membership" className={styles.planButton}>
         <button>Join Now</button>
+        </Link>
       </section>
     </main>
   );

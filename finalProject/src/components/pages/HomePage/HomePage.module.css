@@ -54,11 +54,26 @@
      padding: 15px 0;
      border-radius: 10px;
      cursor: pointer;
+       transition: 0.2s;
 }
-.exploreButton{
+.getStartedButton{
+border:none;
+}
+.getStartedButton:hover{
+ background-color: var(--red);
+  color: white;
+  transform: translateY(-2px);
+}
+.exploreButton, .allClassesButton{
+  position: relative;
   color:var(--text);
   background-color: transparent;
   border-color: var(--border-strong);
+   transition: 0.2s;
+}
+
+.exploreButton:hover, .allClassesButton:hover{
+  border-color:var(--yellow)
 }
 .benefitsContainer{
   display: flex;

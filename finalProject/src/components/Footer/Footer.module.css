@@ -155,6 +155,14 @@
     height:25px;
     padding-right:20px;
 }
+.location p, .phone p, .email p{
+  margin-bottom:0;
+  font-size: var(--fs-body-s);
+}
+.location , .phone , .email {
+margin:7px 0 ;
+}
+
 
 
 
