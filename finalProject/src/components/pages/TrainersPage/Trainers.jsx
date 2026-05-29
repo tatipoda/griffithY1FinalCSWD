@@ -8,7 +8,7 @@ function Trainers() {
       <section className={`${styles.previewTrainers} preview`}>
         <div className="container">
           <div className="previewInner">
-            <h1>Meet the Coaches</h1>
+            <h1 className={styles.previewTitle}>Meet the Coaches</h1>
             <p className="description">
               The people behind every set, every form check, every personal best
             </p>

@@ -23,6 +23,10 @@ section {
   background-size: cover;
 }
 
+.previewTitle{
+text-align: center;
+}
+
 .trainersTeamInner {
   display: flex;
   align-items: center;
