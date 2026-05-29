@@ -239,7 +239,11 @@
   margin-bottom: 20px;
   font-size: 32px;
 }
-
+@media (max-width: 1200px) {
+  .cards {
+     grid-template-columns: repeat(2, 1fr);
+  }
+} 
 
 
 @media (max-width: 900px) {
@@ -251,9 +255,6 @@
     grid-template-columns: 1fr;
   }
 
-  .trainers {
-    grid-template-columns: 1fr;
-  }
   .benefitsContainer{
     flex-direction: column;
       padding:20px 20px;
@@ -266,7 +267,7 @@
  
 
 }
-@media(max-width:550px){
+@media(max-width:600px){
 
   .firstColumn, .secondColumn{
     flex-direction: column;

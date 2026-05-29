@@ -32,8 +32,55 @@
 .gymName{
     display: flex;
     flex-direction: column;
-   width:40%;
+    align-items: start;
+    justify-content: start;
+   width:400px;
 }
+/* LOGO */
+.gymName .logo{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 100%;
+    gap:7px;
+}
+.gymName .logoText{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 100%;
+   
+}
+.gymName .logoName{
+    display: flex;
+    gap:10px;
+}
+.gymName .logoSecondWord{
+    color:var(--yellow);
+}
+.gymName .logoMotivation{
+    font-size: 15px;
+      padding:0;
+    margin: 0;
+    margin-bottom:5px;
+}
+.gymName .logoName h2{
+    font-size: 32px;
+    padding:0;
+    margin: 0;
+}
+.gymName .logo img {
+  height: 75px;
+  padding:7px;
+  object-fit: contain;
+  filter: drop-shadow(0 0 6px rgba(0,0,0,0.25));
+}
+
+
+
+
 .footerDetail{
   padding: 60px 6%;
   display: flex;
@@ -43,7 +90,7 @@
 .footerColumns{
     display: flex;
     justify-content: space-evenly;
-    width:60%;
+    width:100%;
     gap:30px;
 }
 
@@ -78,7 +125,7 @@
   transition: 0.2s;
 }
 
-.footer a:hover {
+.footerColumns a:hover {
   transform: translateX(3px);
 }
 
@@ -110,6 +157,9 @@
 }
 
 
+
+
+
 /* Mobile */
 @media (max-width: 800px) {
   .footerDetail {
@@ -132,6 +182,6 @@
   color: inherit;
 }
 
-.footer a:hover {
+.footerColumns a:hover {
   color: var(--yellow);
 }

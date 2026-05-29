@@ -13,7 +13,7 @@ const developers = [
       "Gallery page",
       "FAQs page",
       "Homepage styling",
-      "Responsive design improvements",
+      "Responsive design implementation",
     ],
   },
 

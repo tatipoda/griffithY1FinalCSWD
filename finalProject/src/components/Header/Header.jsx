@@ -34,7 +34,8 @@ function Header({toggleTheme,theme}) {
 
   return (
     <header className={styles.header}>
-    <Link to="/" className={styles.logo}>
+
+     <Link to="/" className={styles.logo}>
     <img src="/titanLogo.png" alt="Titan Lab Logo" />
     <div className={styles.logoText}>
     <div className={styles.logoName}>

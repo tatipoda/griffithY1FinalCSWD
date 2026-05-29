@@ -4,32 +4,22 @@
     url("../../assets/gallerry/headerClasses.png") center 45% / cover no-repeat !important;
 }
 
+
+[data-theme="light"] .previewClasses {
+     background:
+    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+     url("../../assets/gallerry/headerClassesWhite.png");
+    background-position: center 50% !important;
+}
+
 [data-theme="light"] .previewClasses {
   background:
-    linear-gradient(rgba(0, 0, 0, 0.2), rgba(0, 0, 0, 0.45)),
-    url("../../assets/gallerry/headerClassesWhite.png") center 45% / cover no-repeat !important;
-}
-[data-theme="light"] :global(.previewInner) {
-  padding: 28px 36px;
-  border-radius: 18px;
-  background: rgba(255, 255, 255, 0.45);
-  backdrop-filter: blur(8px);
+    linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
+    linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
+  url("../../assets/gallerry/headerClassesWhite.png") center 45% / cover no-repeat !important;
 }
 
-[data-theme="light"] :global(.previewInner h1) {
-  color: #111;
-}
-
-[data-theme="light"] :global(.previewInner .description) {
-  color: #ffcc00;
-  font-weight: 800;
-  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
-}
-
-[data-theme="light"] :global(.previewInner .motivation) {
-  color: #222;
-  font-weight: 600;
-}
 
 
 .classesCta {

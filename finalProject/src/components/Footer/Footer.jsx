@@ -19,7 +19,16 @@ function Footer({theme}) {
       
         <div className={styles.footerDetail}>
       <div className={styles.gymName}>
-        <h2>Titan Lab</h2>
+            <Link to="/" className={styles.logo}>
+          <img src="/titanLogo.png" alt="Titan Lab Logo" />
+          <div className={styles.logoText}>
+          <div className={styles.logoName}>
+          <h2 className={styles.logoFirstWord}>Titan</h2>
+          <h2 className={styles.logoSecondWord}>Lab</h2>
+          </div>
+          <p className={styles.logoMotivation}>Stronger every day</p>
+          </div>
+          </Link>
         <p>Modern fitness club for strength, health and discipline.</p>
       </div>
 

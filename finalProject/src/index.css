@@ -280,7 +280,7 @@ td {
 .previewInner{
     width: 100%;
     margin:0 auto;
-    max-width: 650px;
+    max-width: 950px;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -299,6 +299,7 @@ td {
   color: var(--yellow);
   max-width: 700px;
   margin:0;
+  
 
 }
 .dividerLine{
@@ -306,7 +307,8 @@ td {
     align-items: center;
     justify-content: center;
     gap:4px;
-    margin:15px 0;
+    margin-top:15px;
+    margin-bottom:5px;
 }
 .dividerLine::before, .dividerLine::after{
     content:"";
@@ -331,11 +333,33 @@ td {
     line-height: 22px;
     font-size:18px;
     color:var(--text-dim);
+    padding:10px;
+    
 }
 [data-theme="light"] .motivation {
     color:black;
      
 }
+[data-theme="light"] .previewInner {
+  padding: 28px 36px;
+ 
+}
+
+
+[data-theme="light"] .preview .description {
+  color: #ffcc00;
+  font-weight: 800;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.45);
+}
+
+[data-theme="light"] .preview .motivation {
+  color: #222;
+
+   border-radius: 18px;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(8px);
+}
+
 
 
 
