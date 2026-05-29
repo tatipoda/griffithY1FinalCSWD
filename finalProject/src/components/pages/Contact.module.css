@@ -1,9 +1,11 @@
+/* Dark mode */
 .previewContact{
     background:
     linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.5)),
     url("../../assets/gallerry/headerContact.png");
     background-position: center 50% !important;
 }
+/* Light mode */
 [data-theme="light"] .previewContact {
      background:
     linear-gradient(rgba(255, 255, 255, 0.25), rgba(255, 255, 255, 0.35)),
@@ -11,6 +13,7 @@
      url("../../assets/gallerry/headerContactWhite.png");
     background-position: center 50% !important;
 }
+/* Two column layout for form and contact info */
 .content{
     display: flex;
     width: 95%;
@@ -31,6 +34,7 @@
     flex-direction: column;
     width:100%;
 }
+/* Inner card for both form and contact info */
 .formInner, .contactInner{
     margin:0 auto;
     height: 480px;
@@ -39,6 +43,7 @@
     border-radius: 10px;
     padding:10px 20px;
 }
+/* Section title with yellow left border */
 .title{
     margin-top:10px;
      border-left:4px solid var(--yellow);
@@ -89,7 +94,7 @@ outline: none;
     border:1px solid var(--border-strong);
     border-radius: 10px;
 }
-
+/* Override theming for react international phone */
 :global(.react-international-phone-country-selector){
     margin-right:15px !important;
      border:1px solid var(--border-strong);
@@ -98,8 +103,6 @@ outline: none;
     padding:2.5px;   
 }
 :global(.react-international-phone-input-container){
-    /* border: 1px solid var(--border-strong) !important;
-    border-radius: 10px !important; */
     width: 100%;
 }
 :global(.react-international-phone-input){
@@ -112,9 +115,7 @@ outline: none;
     border: 1px solid var(--border) !important;
     border-radius: 10px !important;
 }
-/* :global(.react-international-phone-country-selector-button__button-content){
-    
-} */
+
 :global(.react-international-phone-country-selector-button){
     height: 100%;
     background-color: var(--bg-card) !important;
@@ -135,6 +136,7 @@ outline: none;
       color: var(--text) !important;
     
 }
+/* Submit button */
 .submitButton{
     width: 100%;
     display: flex;
@@ -147,7 +149,7 @@ outline: none;
      padding: 15px 0;
      border-radius: 10px;
 }
-
+/* contact info items */
 .info{
     display: flex;
     flex-direction: column;
@@ -186,6 +188,7 @@ outline: none;
     margin:5px 0;
     color: var(--text-dim);
 }
+/* Responsive design */
 @media (max-width:1100px){
     .content{
         flex-direction: column;

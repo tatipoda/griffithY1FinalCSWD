@@ -1,3 +1,4 @@
+// Contact page
 import {useState} from 'react';
 import { PhoneInput } from 'react-international-phone';
 import 'react-international-phone/style.css';
@@ -11,19 +12,24 @@ import { FaRegClock } from 'react-icons/fa';
 import styles from './Contact.module.css';
 
 function Contact() {
+  // Phone stored separately as PhoneInput 
   const [phone, setPhone] = useState('');
+  // Controlled form fields
   const [formData, setFormData] = useState({
     firstName: '', 
     secondName: '', 
     email: '',
     message: ''
   })
+  // Update the field in formData on each keystroke
   function handleChange(e){
     setFormData({...formData, [e.target.name]: e.target.value});
   }
   function handleSubmit(e){
     e.preventDefault();
     const fullData = ({...formData, phone: phone})
+    // Send message to the gym via first EmailJS template
+    // then send a confirmation email for the user via second template
     emailjs.send('service_k5p8lok','template_6dzqxfe', fullData)
     .then(() => {
       emailjs.send('service_k5p8lok','template_54t49gp', fullData)})
@@ -41,6 +47,7 @@ function Contact() {
  
   return (
     <main>
+      {/* Preview */}
       <section className={`${styles.previewContact} preview`}>
             <div className="container">
               <div className="previewInner">
@@ -54,10 +61,13 @@ function Contact() {
             </div>
           </section>
 
+{/* Two column layout: contact form on the left, info panel on the right */}
       <div className={styles.content}>
+        {/* Contact form */}
       <form className={styles.form} onSubmit={handleSubmit}>
       <div className={styles.formInner}> 
         <h2 className={styles.title}> Send us a message</h2>
+        {/* First and second name side by side */}
         <div className={styles.groupInput}>
        <div className={styles.inputContainer}>
         <BiUser className={styles.inputIcon} size={30}></BiUser>
@@ -75,13 +85,14 @@ function Contact() {
         <input type="email" placeholder='Email Adress' name='email' onChange={handleChange} required/>
         </div>
 
+{/* International phone picker with Ireland as default country */}
         <div className={styles.inputContainer}>
           <PhoneInput
             defaultCountry={'ie'}
             value={phone}
             onChange={setPhone}
             />
-            {/* <BiPhone className={styles.inputIcon} size={30}></BiPhone> */}
+        
         </div>
         
         <div className={`${styles.inputContainer} ${styles.message}`}>
@@ -96,6 +107,7 @@ function Contact() {
         </div>
       </form>
 
+{/* Contact info panel */}
       <div className={styles.contact}>
         <div className={styles.contactInner}>
           <h2 className={styles.title}> Contact Information</h2>

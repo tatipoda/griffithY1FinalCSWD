@@ -1,3 +1,4 @@
+/* Hero section with full-width background image  */
 .hero {
   min-height: 650px;
   background: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
@@ -9,7 +10,7 @@
   align-items: center;
   padding: 0 6%;
 }
-
+/* Hero text block */
 .heroContent {
   display: flex;
   justify-content: start;
@@ -20,7 +21,7 @@
   color: var(--bg);
   
 }
-
+/* Large display heading */
 .heroContent h1 {
   font-size: 92px;
   margin-bottom: 20px;
@@ -30,6 +31,7 @@
 
   margin:0;
 }
+/* Yellow accent for highlighted text in heading */
 .highlight{
   color:var(--yellow);
 }
@@ -60,6 +62,7 @@
   display: flex;
   gap:30px;
 }
+/* Shared buttons styles */
 .getStartedButton, .exploreButton{
     width: 220px;
     display: flex;
@@ -77,11 +80,13 @@
 .getStartedButton{
 border:none;
 }
+/* Highlight primary button red on hover */
 .getStartedButton:hover{
  background-color: var(--red);
   color: white;
   transform: translateY(-2px);
 }
+/* Outline style for secondary buttons */
 .exploreButton, .allClassesButton{
   position: relative;
   color:var(--text);
@@ -93,6 +98,7 @@ border:none;
 .exploreButton:hover, .allClassesButton:hover{
   border-color:var(--yellow)
 }
+/* Benefits, 4 icons  */
 .benefitsContainer{
   display: flex;
   justify-content: space-evenly;
@@ -109,6 +115,7 @@ border:none;
   width:100%;
 
 }
+/* single benefit, icon and text by side */
 .benefit{
   display: flex;
   gap:15px;
@@ -130,21 +137,24 @@ border:none;
   margin:0;
   color:var(--text-muted)
 }
+/* Yellow icon color */
 .benefitIcon{
   flex-shrink: 0;
   color:var(--yellow);
 }
 
-
+/* Page section with bottom line */
 .section {
   padding: 60px 6%;
   border-bottom: 1px solid var(--border);
 }
+/* Small yellow lable above section heading */
 .groupName{
   font-size: 20px;
   color:var(--yellow);
  margin:0;
 }
+
 .titleContainer, .titleContainerCoaches {
   display: flex;
   border-bottom:1px solid var(--border-strong);
@@ -161,6 +171,7 @@ border:none;
   font-size: 30px;
   margin:0;
 }
+/* view all classes button */
 .allClassesButton{
      width: 270px;
     display: flex;
@@ -180,12 +191,13 @@ border:none;
   color:var(--yellow);
 }
 
-
+/* 4 column class card grid */
 .cards {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 15px;
 }
+/* Individual class card */
 .card {
   border: 1px solid var(--border-strong);
   border-radius: 10px;
@@ -223,12 +235,12 @@ border:none;
   color:var(--text-muted);
 }
 
-
+/* Centered view full schedule */
 .sectionAction {
   margin-top: 36px;
   text-align: center;
 }
-
+/* Yellow outline link button */
 .sectionButton {
   display: inline-block;
   padding: 14px 28px;
@@ -272,6 +284,8 @@ border:none;
   margin-bottom: 20px;
   font-size: 32px;
 }
+/* Reposponsive design, 
+collapse to 2 column card grid on tablet and 1 column on mobile */
 @media (max-width: 1200px) {
   .cards {
      grid-template-columns: repeat(2, 1fr);
