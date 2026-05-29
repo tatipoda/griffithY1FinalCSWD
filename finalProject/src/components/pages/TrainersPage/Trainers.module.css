@@ -19,6 +19,8 @@ section {
     url("../../../assets/trainers/trainersTeam.png");
   background-position: center 30%;
   margin-bottom: 40px;
+    background-repeat: no-repeat;
+  background-size: cover;
 }
 
 .trainersTeamInner {
@@ -46,6 +48,8 @@ section {
     linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)),
     url("../../../assets/trainers/trainersTeamWhite7.jpg");
   background-position: center 30%;
+  background-repeat: no-repeat;
+  background-size: cover;
 }
 
 /* inners */
