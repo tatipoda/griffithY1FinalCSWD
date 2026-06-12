@@ -5,6 +5,7 @@ import styles from "./Header.module.css";
 import { FaArrowRight } from 'react-icons/fa';
 import { FiMoon } from 'react-icons/fi';
 import { BsSun } from 'react-icons/bs';
+import titanLogo from "../../assets/titanLogo.png";
 
 function Header({toggleTheme,theme}) {
     const[burgerMenuOpen, setBurgerMenuOpen] = useState(false);
@@ -36,7 +37,7 @@ function Header({toggleTheme,theme}) {
     <header className={styles.header}>
 
      <Link to="/" className={styles.logo}>
-    <img src="/titanLogo.png" alt="Titan Lab Logo" />
+    <img src={titanLogo} alt="Titan Lab Logo" />
     <div className={styles.logoText}>
     <div className={styles.logoName}>
     <h2 className={styles.logoFirstWord}>Titan</h2>
@@ -60,7 +61,7 @@ function Header({toggleTheme,theme}) {
       <nav className={`${styles.navMobile} ${burgerMenuOpen ? styles.open : ''}`}>
         <div className={styles.drawerTop}>
             <Link to="/" className={styles.drawerBrand} onClick={closeBurgerMenu}>
-                <img src="/titanLogo.png" alt="Titan Lab" />
+                <img src={titanLogo} alt="Titan Lab" />
                 <span>Titan Lab</span>
             </Link>
             <button className={styles.drawerClose} onClick={closeBurgerMenu}>×</button>
