@@ -6,6 +6,7 @@ import instagramBlack from '../../assets/icons/instagramBlack.png';
 import instagramWhite from '../../assets/icons/instagramWhite.png';
 import tikTokBlack from '../../assets/icons/tikTokBlack.png';
 import tikTokWhite from '../../assets/icons/tikTokWhite.png';
+import titanLogo from '../../assets/titanLogo.png';
 
 function Footer({theme}) {
   return (
@@ -13,14 +14,14 @@ function Footer({theme}) {
       <div className={styles.dividerContainer}>
         <div className={styles.line}></div>
         <div className={styles.logoWrap}>
-          <img src="/titanLogo.png" alt="Titan Lab Logo" />
+          <img src={titanLogo} alt="Titan Lab Logo" />
         </div>
       </div>
       
         <div className={styles.footerDetail}>
       <div className={styles.gymName}>
             <Link to="/" className={styles.logo}>
-          <img src="/titanLogo.png" alt="Titan Lab Logo" />
+          <img src={titanLogo} alt="Titan Lab Logo" />
           <div className={styles.logoText}>
           <div className={styles.logoName}>
           <h2 className={styles.logoFirstWord}>Titan</h2>
