@@ -2,6 +2,7 @@ import styles from "./Classes.module.css";
 import WeeklySchedule from "../classes/WeeklySchedule";
 import ClassCatalogue from "../classes/ClassCatalogue";
 import ClassesFaq from "../classes/ClassesFaq";
+import { Link } from "react-router-dom";
 
 function Classes() {
   return (
@@ -49,7 +50,7 @@ function Classes() {
           for your goals.
         </p>
 
-        <a href="/contact">Contact Us</a>
+        <Link to="/contact">Contact Us</Link>
       </section>
 
     </main>

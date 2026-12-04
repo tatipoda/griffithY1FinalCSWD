@@ -7,8 +7,9 @@ import App from './App.jsx'
 
 emailjs.init('YY1cDV7PbiQIBm57K');
 
-// hash router works when you just open the file
-const Router = import.meta.env.VITE_OFFLINE ? HashRouter : BrowserRouter;
+// Hash routing supports local HTML files and GitHub Pages.
+const useHashRouter = import.meta.env.VITE_OFFLINE === '1' || import.meta.env.VITE_GITHUB_PAGES === '1';
+const Router = useHashRouter ? HashRouter : BrowserRouter;
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
