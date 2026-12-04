@@ -1,4 +1,4 @@
-# Titan Lab — Collaborative Web Project
+# Titan Lab
 
 Titan Lab is a collaborative web development project completed by three first-year students in 2026. The main goal was to gain practical experience in teamwork, Git workflows, and task coordination while building a responsive website for a fictional gym using JavaScript and React.
 
